@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Login Status Sentinel</string>
+    <string name="notification_channel_status">Status monitoring</string>
+    <string name="notification_channel_alert">Logout alerts</string>
+    <string name="notification_title_monitoring">Monitoring login status</string>
+    <string name="notification_body_ok">Last state: %1$s @ %2$s</string>
+    <string name="notification_body_alert">Alert active — tap to acknowledge</string>
+</resources>
